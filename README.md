@@ -2,7 +2,7 @@
 
 **Analista de Dados de PCP na SUPORTE REI** · Graduando em Sistemas de Informação na FIAP (2025 – atual)
 
-Desenvolvo sistemas e automações que tiram trabalho manual do dia a dia: apps web em React + Supabase, programas no ERP TOTVS Datasul e automações em Python com IA. Busco oportunidades em **desenvolvimento backend, full-stack e dados**.
+Desenvolvo sistemas e automações que tiram trabalho manual do dia a dia: apps web em React + Supabase, programas no ERP TOTVS Datasul e automações em Python com IA. Tenho conhecimento em **desenvolvimento backend, full-stack e dados**.
 
 <a href="https://www.linkedin.com/in/luisrivalta/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
 <a href="mailto:luisg16fernandes@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"></a>
