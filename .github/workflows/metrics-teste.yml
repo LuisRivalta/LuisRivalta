@@ -37,7 +37,12 @@ jobs:
           plugin_languages_categories: programming
           plugin_languages_limit: 8
           plugin_languages_analysis_timeout: 30
+          # BubsList tem a pasta .vite/deps (160k linhas de bibliotecas) commitada no historico.
+          plugin_languages_skipped: BubsList
 
           # Linhas adicionadas/removidas: total + grafico no tempo.
           plugin_lines: yes
           plugin_lines_sections: base, history
+          plugin_lines_skipped: BubsList
+          # A API de estatisticas do GitHub devolve zero na 1a consulta; o delay refaz a consulta.
+          plugin_lines_delay: 30
