@@ -19,7 +19,7 @@ Desenvolvo sistemas e automações que tiram trabalho manual do dia a dia: apps 
 
 ## 🏆 Conquistas
 
-- **Top 3 no FIAP NEXT · Enterprise Challenge 2026**, em parceria com a EGESP · projeto **Cidadão Informa**
+- **Top 3 no FIAP NEXT · Enterprise Challenge 2026**, em parceria com a EGESP · projeto [**Cidadão Informa**](https://github.com/gabrielvilela12/Cidadao-Informa) (em equipe; React + Spring Boot + PostgreSQL)
 - **Top 3 no FIAP NEXT · Enterprise Challenge 2025**, em parceria com a Palo Alto Networks · projeto [**Match Hub**](https://github.com/Rodrigo635/match-hub) (em equipe; Next.js + Spring Boot)
 
 ## 🚀 Projetos em destaque
