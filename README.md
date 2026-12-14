@@ -28,6 +28,8 @@ Desenvolvo sistemas e automações que tiram trabalho manual do dia a dia: apps 
 |---|---|---|
 | [**Horus Parfum**](https://github.com/LuisRivalta/horusparfum-control) | Painel de gestão financeira e de estoque feito para a Horus Parfum | React 19, FastAPI, Supabase, Three.js |
 | [**Rifa Aí**](https://github.com/LuisRivalta/RifaArq-Urb) · [site](https://rifa-arq-urb.vercel.app) | Plataforma de rifas: várias rifas por usuário, equipe com convite, vendas com comprovante Pix e sorteio público | React 19, TypeScript, Supabase |
+| [**Cidadão Informa**](https://github.com/gabrielvilela12/Cidadao-Informa) | 🏆 Top 3 Enterprise Challenge 2026. Sistema web de zeladoria pública e acessibilidade urbana (em equipe) | React, Spring Boot, PostgreSQL |
+| [**Match Hub**](https://github.com/Rodrigo635/match-hub) · [site](https://match-hub.vercel.app) | 🏆 Top 3 Enterprise Challenge 2025. Portal de e-sports com campeonatos, calendário, notícias e perfil de jogador (em equipe) | Next.js, Spring Boot |
 | [**Blumii**](https://github.com/LuisRivalta/FinanceFlow) | Finanças pessoais: dashboard, cartões, financiamentos e carteira de investimentos | Next.js, Supabase, Chart.js, Gemini |
 | [**CuidaQuemCuida**](https://github.com/LuisRivalta/CuidaQuemCuida) | Rede de revezamento para cuidadores familiares (Global Solution FIAP, fui o Product Owner) | Java, PostgreSQL, JavaScript |
 | [**Bubs2Do**](https://github.com/LuisRivalta/BubsList) | Lista de desejos para casais, com testes automatizados e segurança por linha no banco | React, TypeScript, Supabase |
