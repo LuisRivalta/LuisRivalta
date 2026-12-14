@@ -1,12 +1,14 @@
-# TESTE descartavel do lowlighter/metrics: gera metrics-teste.svg e nao mexe no README.
-# Conta seus repositorios (publicos e privados) pelo token METRICS_TOKEN (segredo do repo).
-name: Metrics (teste)
+# Gera metrics.svg (estatisticas do perfil) todo dia, contando repositorios publicos e privados.
+# Token: segredo METRICS_TOKEN (classic, escopos repo + read:user).
+name: Metrics
 
 on:
+  schedule:
+    - cron: "0 9 * * *" # 06h em Brasilia
   workflow_dispatch:
   push:
     branches: [main]
-    paths: [".github/workflows/metrics-teste.yml"]
+    paths: [".github/workflows/metrics.yml"]
 
 permissions:
   contents: write
@@ -15,18 +17,19 @@ jobs:
   metrics:
     runs-on: ubuntu-latest
     steps:
-      - uses: lowlighter/metrics@latest
+      # Versao fixa (v3.34): a ferramenta recebe o seu token, entao nao segue o @latest.
+      - uses: lowlighter/metrics@65836723097537a54cd8eb90f61839426b4266b6
         with:
           token: ${{ secrets.METRICS_TOKEN }}
           committer_token: ${{ secrets.GITHUB_TOKEN }}
-          committer_message: "chore: metrics de teste"
-          filename: metrics-teste.svg
+          committer_message: "chore: atualiza metrics.svg"
+          filename: metrics.svg
           user: LuisRivalta
           template: classic
           config_timezone: America/Sao_Paulo
 
-          # So totais: nenhum nome de repositorio privado aparece na imagem.
           # So o cabecalho: activity/community/repositories mostram zeros (PRs, issues, estrelas, licenca).
+          # Nenhum nome de repositorio privado aparece na imagem.
           base: header
           repositories_affiliations: owner
           commits_authoring: LuisRivalta, Luis Rivalta, Luis Gustavo Fernandes Rivalta
@@ -39,11 +42,9 @@ jobs:
           plugin_languages_limit: 8
           plugin_languages_threshold: 1%
           plugin_languages_analysis_timeout: 30
-          # BubsList tem a pasta .vite/deps (160k linhas de bibliotecas) commitada no historico.
+          # BubsList tem a pasta .vite/deps (160k linhas de bibliotecas) num commit antigo.
           plugin_languages_skipped: BubsList
 
-          # plugin_lines removido: somava package-lock, HTML gerado etc. (396k "linhas", inflado).
-
-          # Calendario do ano com sequencias e media de contribuicoes por dia (so numeros positivos).
+          # Calendario do ano com sequencias e media de contribuicoes por dia.
           plugin_isocalendar: yes
           plugin_isocalendar_duration: full-year
