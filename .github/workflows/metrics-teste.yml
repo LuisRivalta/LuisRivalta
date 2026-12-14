@@ -26,7 +26,8 @@ jobs:
           config_timezone: America/Sao_Paulo
 
           # So totais: nenhum nome de repositorio privado aparece na imagem.
-          base: header, activity, repositories
+          # So o cabecalho: activity/community/repositories mostram zeros (PRs, issues, estrelas, licenca).
+          base: header
           repositories_affiliations: owner
           commits_authoring: LuisRivalta, Luis Rivalta, Luis Gustavo Fernandes Rivalta
 
@@ -36,13 +37,13 @@ jobs:
           plugin_languages_details: percentage, lines
           plugin_languages_categories: programming
           plugin_languages_limit: 8
+          plugin_languages_threshold: 1%
           plugin_languages_analysis_timeout: 30
           # BubsList tem a pasta .vite/deps (160k linhas de bibliotecas) commitada no historico.
           plugin_languages_skipped: BubsList
 
-          # Linhas adicionadas/removidas: total + grafico no tempo.
-          plugin_lines: yes
-          plugin_lines_sections: base, history
-          plugin_lines_skipped: BubsList
-          # A API de estatisticas do GitHub devolve zero na 1a consulta; o delay refaz a consulta.
-          plugin_lines_delay: 30
+          # plugin_lines removido: somava package-lock, HTML gerado etc. (396k "linhas", inflado).
+
+          # Calendario do ano com sequencias e media de contribuicoes por dia (so numeros positivos).
+          plugin_isocalendar: yes
+          plugin_isocalendar_duration: full-year
